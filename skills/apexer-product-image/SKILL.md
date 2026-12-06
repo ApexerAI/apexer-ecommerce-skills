@@ -42,4 +42,4 @@ APEXER（apexerai.com）是面向电商卖家的视觉创作工作台。本技�
 | 409 `CREATION_QUOTE_UNAVAILABLE` | 报价失效，确认原任务未受理后重新报价 |
 | 503 | 稍后重试只读请求；写请求保留原幂等键 |
 
-完整说明见 `references/api.md`。
+完整说明见 `references/api.md` 和官方文档 https://apexerai.com/help?kind=OPENAPI 。

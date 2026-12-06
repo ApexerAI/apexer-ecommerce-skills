@@ -4,7 +4,7 @@
 
 Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能一个文件夹，核心是 `SKILL.md`），可用于 Claude Code、Codex 以及其他支持 Skills 的智能体。
 
-官网：https://apexerai.com/?utm_source=github&utm_medium=readme ｜ 价格：https://apexerai.com/pricing ｜ OpenAPI 说明：[references/api.md](skills/apexer-product-image/references/api.md)
+官网：https://apexerai.com/?utm_source=github&utm_medium=readme ｜ 价格：https://apexerai.com/pricing ｜ OpenAPI 文档：https://apexerai.com/help?kind=OPENAPI ｜ 接口速查：[references/api.md](skills/apexer-product-image/references/api.md)
 
 ## 技能列表
 
