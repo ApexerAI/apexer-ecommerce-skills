@@ -4,7 +4,7 @@
 
 Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能一个文件夹，核心是 `SKILL.md`），可用于 Claude Code、Codex 以及其他支持 Skills 的智能体。
 
-官网：https://apexerai.com/?utm_source=github&utm_medium=readme ｜ 价格：https://apexerai.com/pricing ｜ OpenAPI 文档：https://apexerai.com/help?kind=OPENAPI
+官网：https://apexerai.com/?utm_source=github&utm_medium=readme ｜ 价格：https://apexerai.com/pricing ｜ OpenAPI 说明：[references/api.md](skills/apexer-product-image/references/api.md)
 
 ## 技能列表
 
@@ -24,6 +24,18 @@ Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能
 | `apexer-listing-launch-checklist` | 上新前检查清单 | 否 |
 | `apexer-customer-service-scripts` | 售前售后客服话术 | 否 |
 | `apexer-review-reply` | 评价分类与回复 | 否 |
+| `apexer-amazon-main-image-check` | 亚马逊主图合规检查：纯白背景、商品占比、文字水印、尺寸、AI 生成人物标签（依据卖家平台官方页面） | 否 |
+| `apexer-tiktok-shop-image-check` | TikTok Shop 美国站商品图检查，含 AI 生成内容五类红线 | 否 |
+| `apexer-ebay-listing-photo-check` | eBay 图片政策检查：像素、格式、边框文字水印、图片来源 | 否 |
+| `apexer-etsy-listing-photo-check` | Etsy 图片要求检查：未编辑实物照、AI 修图边界与披露 | 否 |
+| `apexer-ai-image-platform-rules` | AI 生成商品图在亚马逊、TikTok Shop、Etsy、eBay 能不能用、要不要标注 | 否 |
+| `apexer-apparel-image-set` | 服装套图规划：模特上身、面料做工、颜色、尺码表 | 否 |
+| `apexer-beauty-image-set` | 美妆个护套图规划：质地、成分、使用步骤，功效宣称提醒 | 否 |
+| `apexer-electronics-image-set` | 3C 数码套图规划：接口按键、参数、兼容、包装清单 | 否 |
+| `apexer-home-furniture-image-set` | 家居家具套图规划：空间场景、尺寸、材质、安装 | 否 |
+| `apexer-product-photo-prep` | AI 出图前的商品原图检查与补拍清单 | 否 |
+
+平台规则类技能只引用各平台官方帮助页（2026-12-06 核对），并注明出处；平台规则会更新，以平台最新页面为准。
 
 不需要账号的技能只做分析和文案，输出的「制作要求」可以直接粘贴到 APEXER 出图，也可以交给 `apexer-product-image` 自动完成。
 
@@ -33,13 +45,13 @@ Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能
 
 ```bash
 # 安装全部技能
-npx skills add SilverLining1-source/apexer-ecommerce-skills
+npx skills add ApexerAI/apexer-ecommerce-skills
 
 # 只安装部分技能
-npx skills add SilverLining1-source/apexer-ecommerce-skills --skill apexer-product-image apexer-ecommerce-image-set-planner
+npx skills add ApexerAI/apexer-ecommerce-skills --skill apexer-product-image apexer-ecommerce-image-set-planner
 
 # 查看可安装的技能
-npx skills add SilverLining1-source/apexer-ecommerce-skills --list
+npx skills add ApexerAI/apexer-ecommerce-skills --list
 ```
 
 手动安装：把 `skills/` 下需要的文件夹复制到智能体的技能目录，例如 Claude Code 的 `~/.claude/skills/`，然后重新打开智能体。
@@ -59,15 +71,18 @@ npx skills add SilverLining1-source/apexer-ecommerce-skills --list
 - 「为这款保温杯策划一整套主图和详情图」→ `apexer-ecommerce-image-set-planner`
 - 「检查这段详情页文案里的违禁词」→ `apexer-compliance-word-check`
 - 「用 APEXER 给这张商品图出三张场景图」→ `apexer-product-image`（会先报价，确认后再出图）
+- 「检查这张亚马逊主图合不合规」→ `apexer-amazon-main-image-check`
+- 「我用 AI 换了背景，TikTok Shop 和 Etsy 能用吗」→ `apexer-ai-image-platform-rules`
+- 「帮我规划一套连衣裙的主图和详情图」→ `apexer-apparel-image-set`
 
 ---
 
 ## English
 
-**APEXER (apexerai.com) is a visual creation workspace for e-commerce sellers: upload a product photo and generate a full set of main and detail images in one submission. A signed OpenAPI is available.** This repository contains official APEXER Agent Skills for common e-commerce tasks: product research, selling points, titles, image-set planning, image briefs, main-image CTR diagnosis, compliance checks, and generating images with APEXER.
+**APEXER (apexerai.com) is a visual creation workspace for e-commerce sellers: upload a product photo and generate a full set of main and detail images in one submission. A signed OpenAPI is available.** This repository contains official APEXER Agent Skills for common e-commerce tasks: product research, selling points, titles, image-set planning, image briefs, main-image CTR diagnosis, compliance checks, and generating images with APEXER. It also includes listing-photo rule checkers for Amazon main images, TikTok Shop (US), eBay and Etsy, plus a cross-platform guide on AI-generated product images; each cites the platform's official help pages (checked 2026-12-06). Category image-set planners cover apparel, beauty & personal care, electronics, and home & furniture.
 
 ```bash
-npx skills add SilverLining1-source/apexer-ecommerce-skills
+npx skills add ApexerAI/apexer-ecommerce-skills
 ```
 
 The `apexer-product-image` skill calls the APEXER OpenAPI with your own key pair (`APEXER_ACCESS_KEY`, `APEXER_SECRET_KEY`). It always quotes first and only creates a job (which spends credits) when run with `--confirm`. Failed results are not charged. Website: https://apexerai.com/?utm_source=github&utm_medium=readme

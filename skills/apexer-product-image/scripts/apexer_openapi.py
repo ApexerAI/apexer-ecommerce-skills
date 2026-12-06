@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """APEXER OpenAPI client for agent skills (Python standard library only).
 
-Official docs: https://apexerai.com/help?kind=OPENAPI
+Website: https://apexerai.com
 Environment:
   APEXER_ACCESS_KEY, APEXER_SECRET_KEY   your own key pair (Personal Center -> API Keys)
   APEXER_OPENAPI_BASE_URL                optional, defaults to https://openapi.apexerai.com
