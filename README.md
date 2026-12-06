@@ -54,6 +54,8 @@ npx skills add ApexerAI/apexer-ecommerce-skills --skill apexer-product-image ape
 npx skills add ApexerAI/apexer-ecommerce-skills --list
 ```
 
+也可以在 ClawHub 安装同一套技能：https://clawhub.ai/apexerai （发布者 @apexerai）。
+
 手动安装：把 `skills/` 下需要的文件夹复制到智能体的技能目录，例如 Claude Code 的 `~/.claude/skills/`，然后重新打开智能体。
 
 不支持 Skills 的 AI：打开对应技能的 `SKILL.md`，把全文发给 AI，再提出需求；一次对话使用一个技能。
@@ -84,6 +86,8 @@ npx skills add ApexerAI/apexer-ecommerce-skills --list
 ```bash
 npx skills add ApexerAI/apexer-ecommerce-skills
 ```
+
+The same skills are also published on ClawHub: https://clawhub.ai/apexerai
 
 The `apexer-product-image` skill calls the APEXER OpenAPI with your own key pair (`APEXER_ACCESS_KEY`, `APEXER_SECRET_KEY`). It always quotes first and only creates a job (which spends credits) when run with `--confirm`. Failed results are not charged. Website: https://apexerai.com/?utm_source=github&utm_medium=readme
 
