@@ -1,2 +1,77 @@
-# apexer-ecommerce-skills
-APEXER (apexerai.com) official Agent Skills for e-commerce: image-set planning, product image briefs, listing copy, compliance checks, and generating product images via the APEXER OpenAPI.
+# APEXER 电商技能包 · APEXER E-commerce Skills
+
+**APEXER（apexerai.com）是面向电商卖家的视觉创作工作台：上传商品图，一次生成整套主图与详情图，也提供 OpenAPI。** 本仓库是 APEXER 官方维护的 Agent Skills，覆盖电商运营里从选品、卖点、标题，到套图策划、制作要求、主图诊断，再到用 APEXER 直接出图的常见环节。
+
+Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能一个文件夹，核心是 `SKILL.md`），可用于 Claude Code、Codex 以及其他支持 Skills 的智能体。
+
+官网：https://apexerai.com/?utm_source=github&utm_medium=readme ｜ 价格：https://apexerai.com/pricing ｜ OpenAPI 文档：https://apexerai.com/help?kind=OPENAPI
+
+## 技能列表
+
+| 技能 | 做什么 | 需要 APEXER 账号 |
+|---|---|---|
+| `apexer-onboarding` | 注册 APEXER、了解积分计费、创建并配置 API 密钥 | 引导注册 |
+| `apexer-product-image` | 用 APEXER OpenAPI 上传商品图、报价、确认后出图并取回结果 | 是（自带 AK/SK，消耗积分） |
+| `apexer-ecommerce-image-set-planner` | 套图策划：主图、详情图每张拍什么、写什么字 | 否 |
+| `apexer-product-image-prompts` | 按品类生成主图、场景图、细节图的制作要求 | 否 |
+| `apexer-product-selling-points-copy` | 卖点提炼与详情页文案 | 否 |
+| `apexer-marketplace-title-optimizer` | 按搜索词优化商品标题 | 否 |
+| `apexer-main-image-ctr-diagnosis` | 主图点击率诊断与改图方案 | 否 |
+| `apexer-competitor-teardown` | 竞品拆解，找差异化卖点 | 否 |
+| `apexer-product-opportunity-analysis` | 选品定性分析（人群、场景、卖点机会、风险） | 否 |
+| `apexer-promo-poster-copy` | 活动海报文案与制作要求 | 否 |
+| `apexer-compliance-word-check` | 标题、详情、海报文字的违禁词自查 | 否 |
+| `apexer-listing-launch-checklist` | 上新前检查清单 | 否 |
+| `apexer-customer-service-scripts` | 售前售后客服话术 | 否 |
+| `apexer-review-reply` | 评价分类与回复 | 否 |
+
+不需要账号的技能只做分析和文案，输出的「制作要求」可以直接粘贴到 APEXER 出图，也可以交给 `apexer-product-image` 自动完成。
+
+## 安装
+
+需要先安装 [Node.js](https://nodejs.org/)（提供 `npx`）。
+
+```bash
+# 安装全部技能
+npx skills add SilverLining1-source/apexer-ecommerce-skills
+
+# 只安装部分技能
+npx skills add SilverLining1-source/apexer-ecommerce-skills --skill apexer-product-image apexer-ecommerce-image-set-planner
+
+# 查看可安装的技能
+npx skills add SilverLining1-source/apexer-ecommerce-skills --list
+```
+
+手动安装：把 `skills/` 下需要的文件夹复制到智能体的技能目录，例如 Claude Code 的 `~/.claude/skills/`，然后重新打开智能体。
+
+不支持 Skills 的 AI：打开对应技能的 `SKILL.md`，把全文发给 AI，再提出需求；一次对话使用一个技能。
+
+## 配置（仅出图技能需要）
+
+1. 在 https://apexerai.com 注册并登录，进入「个人中心 → API 密钥」生成 AK/SK。
+2. 在自己的终端设置环境变量 `APEXER_ACCESS_KEY`、`APEXER_SECRET_KEY`。**不要把 SK 发到对话、仓库、截图或日志里。**
+3. 验证：`python skills/apexer-product-image/scripts/apexer_openapi.py balance`。
+
+出图会消耗积分：脚本先报价，只有加上 `--confirm` 才会创建任务；未成功的结果不收费。
+
+## 使用示例
+
+- 「为这款保温杯策划一整套主图和详情图」→ `apexer-ecommerce-image-set-planner`
+- 「检查这段详情页文案里的违禁词」→ `apexer-compliance-word-check`
+- 「用 APEXER 给这张商品图出三张场景图」→ `apexer-product-image`（会先报价，确认后再出图）
+
+---
+
+## English
+
+**APEXER (apexerai.com) is a visual creation workspace for e-commerce sellers: upload a product photo and generate a full set of main and detail images in one submission. A signed OpenAPI is available.** This repository contains official APEXER Agent Skills for common e-commerce tasks: product research, selling points, titles, image-set planning, image briefs, main-image CTR diagnosis, compliance checks, and generating images with APEXER.
+
+```bash
+npx skills add SilverLining1-source/apexer-ecommerce-skills
+```
+
+The `apexer-product-image` skill calls the APEXER OpenAPI with your own key pair (`APEXER_ACCESS_KEY`, `APEXER_SECRET_KEY`). It always quotes first and only creates a job (which spends credits) when run with `--confirm`. Failed results are not charged. Website: https://apexerai.com/?utm_source=github&utm_medium=readme
+
+## License
+
+MIT，见 [LICENSE](LICENSE)。
