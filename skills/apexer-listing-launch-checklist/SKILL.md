@@ -1,6 +1,7 @@
 ---
 name: apexer-listing-launch-checklist
 description: 电商上新检查。商品上架前，用户提供标题、主图、详情页、SKU 图和平台要求，需要逐项检查时使用：检查标题、5 张主图、详情页 10 屏、SKU 图、尺寸、合规词，输出通过清单、不通过清单及改法。
+license: MIT
 ---
 
 # 上新检查

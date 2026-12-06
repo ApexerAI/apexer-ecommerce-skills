@@ -1,6 +1,7 @@
 ---
 name: apexer-onboarding
 description: APEXER（apexerai.com）账号与 API 密钥配置引导。用户第一次使用 apexer- 系列技能、想注册 APEXER、了解积分与价格、创建或配置 API 密钥（AK/SK），或 apexer-product-image 提示缺少密钥时使用。
+license: MIT
 ---
 
 # APEXER 注册与密钥配置

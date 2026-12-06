@@ -1,6 +1,7 @@
 ---
 name: apexer-ai-image-platform-rules
 description: AI 生成商品图在各平台能不能用。用户用 AI 生成或修改了商品图（换背景、做场景、生成模特、修图），想知道在亚马逊、TikTok Shop、Etsy、eBay 能不能用、要不要标注或披露时使用：按各平台官方页面对照允许做什么、不能做什么、需要标注什么，输出逐平台结论和上传前要做的事。
+license: MIT
 ---
 
 # AI 商品图平台规则对照

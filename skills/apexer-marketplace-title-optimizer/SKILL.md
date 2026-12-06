@@ -1,6 +1,7 @@
 ---
 name: apexer-marketplace-title-optimizer
 description: 闲鱼、淘宝、拼多多商品标题优化。用户需要撰写或修改商品标题、提高搜索展示机会时使用：列出买家可能使用的搜索词，按平台习惯组合成标题，并给出正文开头和标签。
+license: MIT
 ---
 
 # 商品标题优化（闲鱼 / 淘宝 / 拼多多）

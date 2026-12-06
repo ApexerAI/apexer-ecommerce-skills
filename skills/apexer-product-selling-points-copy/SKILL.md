@@ -1,6 +1,7 @@
 ---
 name: apexer-product-selling-points-copy
 description: 商品卖点提炼与详情页文案。用户给出商品参数、说明书、买家评价或自己写的介绍时使用：提炼核心卖点，输出主图短文案和详情页每一屏的标题和正文。
+license: MIT
 ---
 
 # 商品卖点提炼 + 详情页文案

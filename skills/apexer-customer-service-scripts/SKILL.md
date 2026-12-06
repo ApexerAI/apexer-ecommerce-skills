@@ -1,6 +1,7 @@
 ---
 name: apexer-customer-service-scripts
 description: 电商客服话术。用户提供商品信息和买家常见问题，需要一套可直接使用的客服回复时使用：输出售前、售中、售后三类标准回复模板；用户未提供的信息以【待补充】标出，不编造承诺。
+license: MIT
 ---
 
 # 客服话术

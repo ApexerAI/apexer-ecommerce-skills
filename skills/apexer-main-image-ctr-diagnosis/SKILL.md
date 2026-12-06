@@ -1,6 +1,7 @@
 ---
 name: apexer-main-image-ctr-diagnosis
 description: 电商主图点击率诊断。用户提供主图截图或文字描述，需要找出主图点击率低的原因及改法时使用：按 10 条标准逐条判断，输出问题、改法和重做用的制作要求。
+license: MIT
 ---
 
 # 主图点击率诊断

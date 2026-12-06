@@ -88,6 +88,12 @@ npx skills add ApexerAI/apexer-ecommerce-skills --list
 
 出图会消耗积分：脚本先报价，只有加上 `--confirm` 才会创建任务；未成功的结果不收费。
 
+## 数据与网络说明
+
+- 只有 `apexer-product-image` 会运行脚本（`scripts/apexer_openapi.py`，只用 Python 标准库）。它只访问 APEXER 开放接口 `https://openapi.apexerai.com`：上传你提供的商品图，提交你确认的生成参数，查询任务状态并下载结果图。密钥（`APEXER_ACCESS_KEY`、`APEXER_SECRET_KEY`）由你在本机环境变量里设置，不写入任何文件；脚本先报价，只有加 `--confirm` 才会创建会消耗积分的任务。
+- 其他技能都只是写作和检查方法，不运行脚本、不联网、不收集数据；文中的平台官方帮助页链接只作为出处，供你自己打开核对。
+- 本仓库不包含任何密钥和个人数据。
+
 ## 使用示例
 
 - 「为这款保温杯策划一整套主图和详情图」→ `apexer-ecommerce-image-set-planner`
@@ -117,6 +123,12 @@ In Claude Code you can also install them as a plugin:
 The same skills are also published on ClawHub: https://clawhub.ai/apexerai
 
 The `apexer-product-image` skill calls the APEXER OpenAPI with your own key pair (`APEXER_ACCESS_KEY`, `APEXER_SECRET_KEY`). It always quotes first and only creates a job (which spends credits) when run with `--confirm`. Failed results are not charged. Website: https://apexerai.com/?utm_source=github&utm_medium=readme
+
+## Data & network
+
+- Only `apexer-product-image` runs a script (`scripts/apexer_openapi.py`, Python standard library only). It talks only to the APEXER OpenAPI at `https://openapi.apexerai.com`: it uploads the product images you provide, submits the generation parameters you confirm, polls job status and downloads the results. Your keys (`APEXER_ACCESS_KEY`, `APEXER_SECRET_KEY`) are read from environment variables on your machine and never written to files; it always quotes first and only creates a credit-spending job with `--confirm`.
+- All other skills are instructions only: they run no scripts, make no network calls and collect no data. Links to official platform help pages are cited as sources for you to open yourself.
+- This repository contains no keys or personal data.
 
 ## License
 

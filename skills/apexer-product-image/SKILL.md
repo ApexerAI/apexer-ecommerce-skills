@@ -1,6 +1,7 @@
 ---
 name: apexer-product-image
 description: 用 APEXER（apexerai.com）OpenAPI 为电商商品生成商品图：上传商品图，读取当前开放的创作类型，报价，经用户确认后创建生成任务，查询进度并取回图片。适用于「用 APEXER 给这张商品图出主图、场景图、详情图」「把商品图批量接入 APEXER 生成」。需要用户自己的 APEXER API 密钥（AK/SK），会消耗用户积分；不适用于不出图的文案、策划类需求（改用其他 apexer- 技能）。
+license: MIT
 ---
 
 # APEXER 商品图生成

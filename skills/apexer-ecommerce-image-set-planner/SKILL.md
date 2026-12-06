@@ -1,6 +1,7 @@
 ---
 name: apexer-ecommerce-image-set-planner
 description: 电商套图策划。用户给出商品名称、卖点或商品图，想做主图、详情图或一整套上新图时使用：输出 5 张主图 + 10 张详情图的完整方案，每张写清画面、图上文字和可直接复制的制作要求。
+license: MIT
 ---
 
 # 电商套图策划

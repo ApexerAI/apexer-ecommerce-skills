@@ -1,6 +1,7 @@
 ---
 name: apexer-etsy-listing-photo-check
 description: Etsy 商品图片要求检查。用户准备 Etsy listing 图片，或问「Etsy 图片尺寸」「Etsy 能不能用 AI 图」「Etsy 要不要实拍图」时使用：按 Etsy 官方帮助页检查像素与比例、格式、数量、必须有一张未经编辑的实物照片、准确反映实物、AI 修图与披露要求，输出检查表和修改建议。
+license: MIT
 ---
 
 # Etsy 商品图片要求检查
