@@ -34,6 +34,19 @@ Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能
 | `apexer-electronics-image-set` | 3C 数码套图规划：接口按键、参数、兼容、包装清单 | 否 |
 | `apexer-home-furniture-image-set` | 家居家具套图规划：空间场景、尺寸、材质、安装 | 否 |
 | `apexer-product-photo-prep` | AI 出图前的商品原图检查与补拍清单 | 否 |
+| `apexer-shopify-product-image-check` | Shopify 商品图检查：格式、像素、比例一致、alt 文字（依据 Shopify 帮助中心） | 否 |
+| `apexer-product-video-storyboard` | 商品短视频分镜脚本：分镜表、前 3 秒、素材清单 | 否 |
+| `apexer-main-image-ab-test` | 主图 A/B 测试方案：单变量测试版本、执行方法、记录表 | 否 |
+| `apexer-image-text-localization-check` | 图上外文检查：拼写乱码、单位尺码、与 listing 一致 | 否 |
+| `apexer-seasonal-image-refresh` | 节日大促换图规划：换图日历、改什么不改什么 | 否 |
+| `apexer-baby-products-image-set` | 母婴用品套图规划：材质安全、月龄尺码、使用步骤 | 否 |
+| `apexer-pet-supplies-image-set` | 宠物用品套图规划：适用体型、使用场景、清洁方式 | 否 |
+| `apexer-sports-outdoor-image-set` | 运动户外套图规划：户外场景、功能演示、参数 | 否 |
+| `apexer-shoes-bags-image-set` | 鞋靴箱包套图规划：多角度、上脚上身、尺码容量 | 否 |
+| `apexer-jewelry-accessories-image-set` | 珠宝配饰套图规划：佩戴效果、细节特写、证书包装 | 否 |
+| `apexer-food-beverage-image-set` | 食品饮料套图规划：实物份量、食用场景、配料营养实拍 | 否 |
+| `apexer-auto-accessories-image-set` | 汽车用品套图规划：装车效果、适配车型、安装步骤 | 否 |
+| `apexer-toys-image-set` | 玩具套图规划：玩法场景、配件全家福、适用年龄与安全警示 | 否 |
 
 平台规则类技能只引用各平台官方帮助页（2026-12-06 核对），并注明出处；平台规则会更新，以平台最新页面为准。
 
@@ -81,7 +94,7 @@ npx skills add ApexerAI/apexer-ecommerce-skills --list
 
 ## English
 
-**APEXER (apexerai.com) is a visual creation workspace for e-commerce sellers: upload a product photo and generate a full set of main and detail images in one submission. A signed OpenAPI is available.** This repository contains official APEXER Agent Skills for common e-commerce tasks: product research, selling points, titles, image-set planning, image briefs, main-image CTR diagnosis, compliance checks, and generating images with APEXER. It also includes listing-photo rule checkers for Amazon main images, TikTok Shop (US), eBay and Etsy, plus a cross-platform guide on AI-generated product images; each cites the platform's official help pages (checked 2026-12-06). Category image-set planners cover apparel, beauty & personal care, electronics, and home & furniture.
+**APEXER (apexerai.com) is a visual creation workspace for e-commerce sellers: upload a product photo and generate a full set of main and detail images in one submission. A signed OpenAPI is available.** This repository contains official APEXER Agent Skills for common e-commerce tasks: product research, selling points, titles, image-set planning, image briefs, main-image CTR diagnosis, compliance checks, and generating images with APEXER. It also includes listing-photo rule checkers for Amazon main images, TikTok Shop (US), eBay, Etsy and Shopify, plus a cross-platform guide on AI-generated product images; each cites the platform's official help pages (checked 2026-12-06). Category image-set planners cover apparel, beauty & personal care, electronics, home & furniture, baby products, pet supplies, sports & outdoor, shoes & bags, jewelry & accessories, food & beverage, auto accessories, and toys. Task skills include product video storyboards, main-image A/B test plans, on-image foreign-text checks, and seasonal image refresh plans.
 
 ```bash
 npx skills add ApexerAI/apexer-ecommerce-skills
