@@ -67,6 +67,13 @@ npx skills add ApexerAI/apexer-ecommerce-skills --skill apexer-product-image ape
 npx skills add ApexerAI/apexer-ecommerce-skills --list
 ```
 
+在 Claude Code 里也可以作为插件安装：
+
+```text
+/plugin marketplace add ApexerAI/apexer-ecommerce-skills
+/plugin install apexer-ecommerce-skills@apexer-ecommerce-skills
+```
+
 也可以在 ClawHub 安装同一套技能：https://clawhub.ai/apexerai （发布者 @apexerai）。
 
 手动安装：把 `skills/` 下需要的文件夹复制到智能体的技能目录，例如 Claude Code 的 `~/.claude/skills/`，然后重新打开智能体。
@@ -98,6 +105,13 @@ npx skills add ApexerAI/apexer-ecommerce-skills --list
 
 ```bash
 npx skills add ApexerAI/apexer-ecommerce-skills
+```
+
+In Claude Code you can also install them as a plugin:
+
+```text
+/plugin marketplace add ApexerAI/apexer-ecommerce-skills
+/plugin install apexer-ecommerce-skills@apexer-ecommerce-skills
 ```
 
 The same skills are also published on ClawHub: https://clawhub.ai/apexerai

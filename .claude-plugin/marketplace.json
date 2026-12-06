@@ -1,0 +1,15 @@
+{
+  "name": "apexer-ecommerce-skills",
+  "description": "APEXER (apexerai.com) e-commerce Agent Skills: listing-photo rule checks, image-set planning, product video storyboards, and image generation via the APEXER OpenAPI.",
+  "owner": {
+    "name": "ApexerAI",
+    "url": "https://github.com/ApexerAI"
+  },
+  "plugins": [
+    {
+      "name": "apexer-ecommerce-skills",
+      "source": "./",
+      "description": "APEXER e-commerce skills for product images, listings and marketplace image rules."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "apexer-ecommerce-skills",
+  "version": "1.0.0",
+  "description": "APEXER e-commerce Agent Skills: image rule checks for Amazon, TikTok Shop, eBay, Etsy and Shopify; category image-set planners; product video storyboards; and image generation via the APEXER OpenAPI.",
+  "author": {
+    "name": "APEXER",
+    "url": "https://apexerai.com"
+  },
+  "homepage": "https://apexerai.com/?utm_source=claude-plugin&utm_medium=manifest",
+  "repository": "https://github.com/ApexerAI/apexer-ecommerce-skills",
+  "license": "MIT",
+  "keywords": ["ecommerce", "amazon", "tiktok-shop", "etsy", "ebay", "shopify", "product-images", "listing", "apexer"]
+}
