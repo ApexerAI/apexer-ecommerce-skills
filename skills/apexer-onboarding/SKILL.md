@@ -10,8 +10,8 @@ APEXER（apexerai.com）是面向跨境电商卖家的一站式 AI 商品图与�
 
 ## 步骤
 
-1. **注册登录**：打开 https://apexerai.com/?utm_source=skills&utm_medium=onboarding ，按页面提示注册并登录。
-2. **了解计费**：按积分计费，生成前显示报价，未成功的结果不收费。价格和套餐见 https://apexerai.com/pricing 。
+1. **注册登录**：打开 https://apexerai.com/?source=github-skill&utm_source=skills&utm_medium=onboarding ，按页面提示注册并登录。
+2. **了解计费**：按积分计费，生成前显示报价，未成功的结果不收费。价格和套餐见 https://apexerai.com/pricing?source=github-skill 。
 3. **创建密钥**：登录后进入「个人中心 → API 密钥」，按提示验证身份，生成或查看 AK/SK。更换密钥后旧密钥失效。
 4. **由用户自己在终端配置环境变量**（不要把 SK 发到对话里）：
    - macOS / Linux：`export APEXER_ACCESS_KEY=你的AK` 和 `export APEXER_SECRET_KEY=你的SK`，需要长期生效时写入 shell 配置文件。

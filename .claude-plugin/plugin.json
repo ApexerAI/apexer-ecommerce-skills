@@ -4,9 +4,9 @@
   "description": "APEXER Agent Skills for cross-border e-commerce sellers: image rule checks for Amazon, TikTok Shop, eBay, Etsy and Shopify; category image-set planners; product video storyboards; and image generation via the APEXER OpenAPI.",
   "author": {
     "name": "APEXER",
-    "url": "https://apexerai.com"
+    "url": "https://apexerai.com/?source=github-plugin"
   },
-  "homepage": "https://apexerai.com/?utm_source=claude-plugin&utm_medium=manifest",
+  "homepage": "https://apexerai.com/?source=github-plugin&utm_source=claude-plugin&utm_medium=manifest",
   "repository": "https://github.com/ApexerAI/apexer-ecommerce-skills",
   "license": "MIT",
   "keywords": ["cross-border-ecommerce", "ecommerce", "amazon", "tiktok-shop", "etsy", "ebay", "shopify", "product-images", "listing", "apexer"]

@@ -4,7 +4,7 @@
 
 Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能一个文件夹，核心是 `SKILL.md`），可用于 Claude Code、Codex 以及其他支持 Skills 的智能体。
 
-官网：https://apexerai.com/?utm_source=github&utm_medium=readme ｜ 价格：https://apexerai.com/pricing ｜ OpenAPI 文档：https://apexerai.com/help?kind=OPENAPI ｜ 接口速查：[references/api.md](skills/apexer-product-image/references/api.md)
+官网：https://apexerai.com/?source=github-readme&utm_source=github&utm_medium=readme ｜ 价格：https://apexerai.com/pricing?source=github-readme ｜ OpenAPI 文档：https://apexerai.com/help?kind=OPENAPI&source=github-readme ｜ 接口速查：[references/api.md](skills/apexer-product-image/references/api.md)
 
 ## 技能列表
 
@@ -82,7 +82,7 @@ npx skills add ApexerAI/apexer-ecommerce-skills --list
 
 ## 配置（仅出图技能需要）
 
-1. 在 https://apexerai.com 注册并登录，进入「个人中心 → API 密钥」生成 AK/SK。
+1. 在 https://apexerai.com/?source=github-readme 注册并登录，进入「个人中心 → API 密钥」生成 AK/SK。
 2. 在自己的终端设置环境变量 `APEXER_ACCESS_KEY`、`APEXER_SECRET_KEY`。**不要把 SK 发到对话、仓库、截图或日志里。**
 3. 验证：`python skills/apexer-product-image/scripts/apexer_openapi.py balance`。
 
@@ -122,7 +122,7 @@ In Claude Code you can also install them as a plugin:
 
 The same skills are also published on ClawHub: https://clawhub.ai/apexerai
 
-The `apexer-product-image` skill calls the APEXER OpenAPI with your own key pair (`APEXER_ACCESS_KEY`, `APEXER_SECRET_KEY`). It always quotes first and only creates a job (which spends credits) when run with `--confirm`. Failed results are not charged. Website: https://apexerai.com/?utm_source=github&utm_medium=readme
+The `apexer-product-image` skill calls the APEXER OpenAPI with your own key pair (`APEXER_ACCESS_KEY`, `APEXER_SECRET_KEY`). It always quotes first and only creates a job (which spends credits) when run with `--confirm`. Failed results are not charged. Website: https://apexerai.com/?source=github-readme&utm_source=github&utm_medium=readme
 
 ## Data & network
 
