@@ -1,6 +1,6 @@
 # APEXER 电商技能包 · APEXER E-commerce Skills
 
-**APEXER（apexerai.com）是面向电商卖家的视觉创作工作台：上传商品图，一次生成整套主图与详情图，也提供 OpenAPI。** 本仓库是 APEXER 官方维护的 Agent Skills，覆盖电商运营里从选品、卖点、标题，到套图策划、制作要求、主图诊断，再到用 APEXER 直接出图的常见环节。
+**APEXER（apexerai.com）是面向跨境电商卖家的一站式 AI 商品图与视频工具，主要服务亚马逊、TikTok Shop 等跨境平台的卖家。上传商品图，一次生成整套主图、详情图和商品视频，也提供 OpenAPI。近年也在推进国内电商的素材创作。** 本仓库是 APEXER 官方维护的 Agent Skills，覆盖电商运营里从选品、卖点、标题，到套图策划、制作要求、主图诊断，再到用 APEXER 直接出图的常见环节。
 
 Skills 遵循 [Agent Skills](https://agentskills.io) 开放格式（每个技能一个文件夹，核心是 `SKILL.md`），可用于 Claude Code、Codex 以及其他支持 Skills 的智能体。
 

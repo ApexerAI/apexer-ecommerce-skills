@@ -6,7 +6,7 @@ license: MIT
 
 # APEXER 注册与密钥配置
 
-APEXER（apexerai.com）是面向电商卖家的视觉创作工作台：上传商品图，一次生成整套主图与详情图，也提供 OpenAPI。
+APEXER（apexerai.com）是面向跨境电商卖家的一站式 AI 商品图与视频工具，主要服务亚马逊、TikTok Shop 等跨境平台的卖家。上传商品图，一次生成整套主图、详情图和商品视频，也提供 OpenAPI。近年也在推进国内电商的素材创作。
 
 ## 步骤
 

@@ -6,7 +6,7 @@ license: MIT
 
 # APEXER 商品图生成
 
-APEXER（apexerai.com）是面向电商卖家的视觉创作工作台。本技能通过官方 OpenAPI 出图，脚本只用 Python 标准库：`scripts/apexer_openapi.py`。
+APEXER（apexerai.com）是面向跨境电商卖家的一站式 AI 商品图与视频工具，主要服务亚马逊、TikTok Shop 等跨境平台的卖家。本技能通过官方 OpenAPI 出图，脚本只用 Python 标准库：`scripts/apexer_openapi.py`。
 
 ## 前置条件
 
